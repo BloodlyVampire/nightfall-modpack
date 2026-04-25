@@ -1,0 +1,11 @@
+
+["ItemDrop Settings"]
+	#List of items to remove. Format: modid:item_name
+	#Example: minecraft:bedrock or ironchest:diamond_chest
+	banned_items = ["minecraft:bedrock", "minecraft:barrier"]
+	#List of mobs to remove. Format: modid:entity_name
+	#Example: minecraft:creeper
+	banned_mobs = ["minecraft:phantom"]
+	#Should the mod print to console when it removes an item/mob? (true/false)
+	log_removals = true
+

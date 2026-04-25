@@ -1,0 +1,1466 @@
+[
+  {
+    "path": "servers.dat",
+    "hash": "50334d31addf12118f1a084830a5680dd6df1e4198c21c6d759894835fbb8e1d"
+  },
+  {
+    "path": "config/ambientsounds-client.json",
+    "hash": "ed1b398794e7b112f1a0c79531ebc9cd56457638c88af0794ebef277b1a45504"
+  },
+  {
+    "path": "config/axesareweapons.json5",
+    "hash": "ca31e5fc7b301b5a10d1ac0912e2d3a32e0cf9805fa78d8a61bc681067c08dfb"
+  },
+  {
+    "path": "config/badmobs-common.toml",
+    "hash": "37a2cc1cc7d7a66a8ca71a851e08f9d1c82dbaf69c680dbc3cb6c64433c8d0c4"
+  },
+  {
+    "path": "config/BerezkaAPI.toml",
+    "hash": "3a5b5ee7127213c45427e4a455909b7d0900db17ae87f1eb8fcc1b746c48c4b7"
+  },
+  {
+    "path": "config/betterthirdperson-common.toml",
+    "hash": "3843f47cb52faddf9bc4d8dd08a4d7e30061e671128d99412ca6a6c27bd1485b"
+  },
+  {
+    "path": "config/cameraoverhaul.toml",
+    "hash": "03468af5900344291fd04da6f565440a7b1403e45f34d0ba029afa1d8f60ccac"
+  },
+  {
+    "path": "config/canary.properties",
+    "hash": "a37eb7f218ab61f3277a103a85c5bd14ff0abe0dff94e17883bcbb5ea28a3855"
+  },
+  {
+    "path": "config/chatanimation.json",
+    "hash": "de5bb1061dcd48c3378f6849658940a465c3e094e5d6c342c5f73ea984da2a8b"
+  },
+  {
+    "path": "config/chat_heads.json5",
+    "hash": "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503"
+  },
+  {
+    "path": "config/chisel-common.toml",
+    "hash": "150bb5c9994515c0d422a3284f14baaf42b8951db5840147a49338fdc074332a"
+  },
+  {
+    "path": "config/clockscreen-client.toml",
+    "hash": "8b41d9b324bf53dfda90276890c42c059849271dbc7e51852a57c71b797c05f2"
+  },
+  {
+    "path": "config/collective.json5",
+    "hash": "b6243b955bf123f86c947510d9f8f3a4b5f7b8fe3775d834f458d60a3223847f"
+  },
+  {
+    "path": "config/comforts-server.toml",
+    "hash": "24702276d0b1d6f7b5e94b4b34cbc5bd426c524a31bc005231324fc1b7976438"
+  },
+  {
+    "path": "config/create-client.toml",
+    "hash": "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c"
+  },
+  {
+    "path": "config/create-common.toml",
+    "hash": "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296"
+  },
+  {
+    "path": "config/create_connected-common.toml",
+    "hash": "8a0892dc26e5540f987ccfa440fae00d72830fc4f2cdfae820682779ea9c7a77"
+  },
+  {
+    "path": "config/create_new_age-client.toml",
+    "hash": "6c43ef83a82c7bfb82f3f5fc39bcdd9fe1cf56c76ca035971cc067f99153fbad"
+  },
+  {
+    "path": "config/create_new_age-common.toml",
+    "hash": "2b94526494fc5aee3fb801a0e5827585d39f028b1383bae85cfb7ca18dae00bb"
+  },
+  {
+    "path": "config/ctm.toml",
+    "hash": "d3068021f3b4be652dc046f688aab061a6acaa0ba437fb0efcf5d577389eba8d"
+  },
+  {
+    "path": "config/cupboard.json",
+    "hash": "08bda8a4a20d302cb97d06bf11c4991e152a3a9e04c17302ea3b42aa77e6b028"
+  },
+  {
+    "path": "config/curios-client.toml",
+    "hash": "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
+  },
+  {
+    "path": "config/curios-common.toml",
+    "hash": "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
+  },
+  {
+    "path": "config/customcameraview-client.toml",
+    "hash": "cc9d9cd48e84a8e27269000d225f95a7f34bb8d572e853d43115acbfce352d24"
+  },
+  {
+    "path": "config/CustomNpcs.cfg",
+    "hash": "4ce54329ed15db0b8a8648896ca547bb12a628dedd1440196fbda66997c6af13"
+  },
+  {
+    "path": "config/doubledoors.json5",
+    "hash": "ed3b25678a185a7c560868e047b60ffd7d7bf9b13d3a45cc5c056f5cfd5b088e"
+  },
+  {
+    "path": "config/dustrial_decor-common.toml",
+    "hash": "0859aa9dc822c15f5ccf26dfc9a6a212b3115ce0c1146fa06651dfca1ee8b9d6"
+  },
+  {
+    "path": "config/embeddium-fingerprint.json",
+    "hash": "f1863ce3ccbfc36b675b4a215ca287e54967e9fc3bfdc46752dc01476ec58830"
+  },
+  {
+    "path": "config/embeddium-mixins.properties",
+    "hash": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
+  },
+  {
+    "path": "config/embeddium-options.json",
+    "hash": "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+  },
+  {
+    "path": "config/equipmentcompare-common.toml",
+    "hash": "d948df75200e0fb832303f0dac6175864ad3704d86912e863b835d8a36421968"
+  },
+  {
+    "path": "config/extragore-common.toml",
+    "hash": "e64c55276f1e7f801fc9f7fe4fa3b2e8a975c49e98bd6a6612768f80ee73e276"
+  },
+  {
+    "path": "config/extragore-property.toml",
+    "hash": "9e1ab0780cbd6795b4cef056bc600325bceecd669e9c3b73290b55c1e8d6ba41"
+  },
+  {
+    "path": "config/fallingleaves-client.toml",
+    "hash": "2cd017af6632239398b694fadf8191d6073cf39585549876cc682843f521ecb3"
+  },
+  {
+    "path": "config/ferritecore-mixin.toml",
+    "hash": "53e846d82c80068ec5284c27aef9a67b6cdcebea31fcce2a33c1cfd6125c7ed1"
+  },
+  {
+    "path": "config/flywheel-client.toml",
+    "hash": "a1f5418ea2735fe080ad97efa9718712496e309bf0e7e859c47b1dd56e751149"
+  },
+  {
+    "path": "config/fml.toml",
+    "hash": "4b9e1f5b9c84ceff8eebff012a1f2530c20659627b3e5e397e88a78e69d746d5"
+  },
+  {
+    "path": "config/forge-client.toml",
+    "hash": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
+  },
+  {
+    "path": "config/fusion-common.toml",
+    "hash": "1c7b60264c47b2669f5b444500e2e905613377ab923d9d728cd3f749b0e12b1a"
+  },
+  {
+    "path": "config/giacomos_bookshelf-server.toml",
+    "hash": "a99878998af6df751514a5e6bccb18a63ed42b59ae959bc648ae130d119ec30d"
+  },
+  {
+    "path": "config/gravestone-client.toml",
+    "hash": "0f7657373c8cccc3e9f11a79533c0c85c84e68762b65e5c6f9728ca9226873d3"
+  },
+  {
+    "path": "config/hourglass-client.toml",
+    "hash": "23c83d21ba514f9dd1aed6a7d4641c1fe0ed48c5a46ce6f802182cce616626f4"
+  },
+  {
+    "path": "config/imitari.toml",
+    "hash": "37c7a3ae75b5a510bf71dea116faaa4d822f3e1b1b857e6e49cc5955b79457d2"
+  },
+  {
+    "path": "config/immediatelyfast.json",
+    "hash": "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+  },
+  {
+    "path": "config/immersive_melodies.json",
+    "hash": "8e33051ca60bcba3e257804d48e3c832b2fa3cd74854230c5915a9d9dae38d66"
+  },
+  {
+    "path": "config/invtweaks-client.toml",
+    "hash": "f4d85357509a83e20021070714a248185d77ce49436d057d1fe282bc34d60d0a"
+  },
+  {
+    "path": "config/itemdrop-common.toml",
+    "hash": "161e4d7f114cae0b00d4463969c7e85ce2f4c1e2114562e8f381ba8214f0d8b7"
+  },
+  {
+    "path": "config/lithostitched.json",
+    "hash": "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
+  },
+  {
+    "path": "config/lootr-client.toml",
+    "hash": "4e37c085446f2a5be3a3cc4765ffc9657e71473245574c3e398c64fef07615a0"
+  },
+  {
+    "path": "config/lootr-common.toml",
+    "hash": "8608b427ee774c20c04cdcd9044269bacd87d74c28497ca6c784a25286d4200f"
+  },
+  {
+    "path": "config/lrarmor-common.toml",
+    "hash": "bdec3b93960e7eb668779b201c0d483f569c9fc10c140d86900e0f9e2539017b"
+  },
+  {
+    "path": "config/minetraps-client.toml",
+    "hash": "cba9f5227c506c4cf5c858fb5d94327c9fe683bcc39029602d5cbd2ac031b8cb"
+  },
+  {
+    "path": "config/modernfix-common.toml",
+    "hash": "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
+  },
+  {
+    "path": "config/modernfix-mixins.properties",
+    "hash": "3553628f1b539f859fbe7c06e482cfec74ab66b1214bb0f713902f317b6f8fb7"
+  },
+  {
+    "path": "config/monolib-common.toml",
+    "hash": "875328038c958562c9d720174940394a1bdf4bc970db79130f9d4850a3a1f0b9"
+  },
+  {
+    "path": "config/mtsconfig.json",
+    "hash": "d9f74bf4347e9128601211b241f7921bab2e108bba87eac12f65d508f388ed54"
+  },
+  {
+    "path": "config/mtsconfigclient.json",
+    "hash": "b6ef28c65817180a3bc3a031ae529bc8f37cf9b5778ff619d5424bef1edb33a1"
+  },
+  {
+    "path": "config/necronomicon.json5",
+    "hash": "f97fc5ae7dd7d312e86ecddf2e4491fee3e3a16b7a26cbb3aa078fdd3255c4df"
+  },
+  {
+    "path": "config/nobz-common.toml",
+    "hash": "16e4f2a0995c19959c4a453e41497214c76c8ac28fb8f66df6a4011774d07536"
+  },
+  {
+    "path": "config/NolandoStructureZ.toml",
+    "hash": "6c5d8989dde1dc60f14f7fecb9ed5a7d0d8f0492998ffbeeceef7c89d54a3363"
+  },
+  {
+    "path": "config/nozombievillagers-common.toml",
+    "hash": "ca9c4fbddfd2fbfb30f32560d9edf67f32ff8153899e643241a0d0b7470de96f"
+  },
+  {
+    "path": "config/oculus.properties",
+    "hash": "59459f5220c1ed249f73883370be8c1e25333d2bc4fbc542dfd00e65ac39e280"
+  },
+  {
+    "path": "config/Outbreak_Gamerules.toml",
+    "hash": "8de19f0bf2523fbe4f1233186a08ec05ab8e304e78081a5f5ec9fbc2d4eb22c3"
+  },
+  {
+    "path": "config/Outbreak_Mob_Stats.toml",
+    "hash": "3915c49edbc404298a3b13f3eef11042bb6ef1c9089d4084b596251a04479bac"
+  },
+  {
+    "path": "config/packetfixer.properties",
+    "hash": "b8e5b1923a12f2190ebee86b5c8dfded8596134e4c726704e6b0b538ab45a474"
+  },
+  {
+    "path": "config/parcool-client.toml",
+    "hash": "b7dd143a8d63e440a7edc15e8b3544aabd54a273bc024ee8e23bec7f57ddf6bc"
+  },
+  {
+    "path": "config/ponder-client.toml",
+    "hash": "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
+  },
+  {
+    "path": "config/protection-pixel.toml",
+    "hash": "77f4e800a6bdebee0bbd0e20e8807662101ca69523a181a27ce9be83156cccd4"
+  },
+  {
+    "path": "config/railways-client.toml",
+    "hash": "f3e6295841dd104d85bbc1bd529c09c4a3bd4a6d0a7cc859f1aa7f866481a10c"
+  },
+  {
+    "path": "config/railways-common.toml",
+    "hash": "1f660c8bd0c374799862392ef7a56253544f5adaf653e59386cd1eb34f94fa2f"
+  },
+  {
+    "path": "config/refurbished_furniture.client.toml",
+    "hash": "d1553bd969f4d66b0ff78ba05da497e039e92b63ade7559e3c592c6f000721ea"
+  },
+  {
+    "path": "config/refurbished_furniture.server.toml",
+    "hash": "aef03659f2f6ecfb23893bca8ec971e9ae21850cb5a772208f06b0df3d9b830c"
+  },
+  {
+    "path": "config/saturn-optimizations.toml",
+    "hash": "47019e25dcb00d2d1da22d725095dc39bcbbf10cdfb8429d8d5a97b231a272b3"
+  },
+  {
+    "path": "config/simplecorelib-common.toml",
+    "hash": "9d2496cf8043eadfba1c0bde1838fda593b99e8ef498b4f8c7cf465d365dc5c1"
+  },
+  {
+    "path": "config/simpleloot.json",
+    "hash": "c159259753562d9af30568e6a7a02824d74645c55594638cce5f1260f17844cf"
+  },
+  {
+    "path": "config/skinlayers.json",
+    "hash": "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
+  },
+  {
+    "path": "config/smallships-client.toml",
+    "hash": "2055d621b5cb01a3a0cc7134bb97d8109f56152938131f7c31bf27b28c264f9b"
+  },
+  {
+    "path": "config/smallships-common.toml",
+    "hash": "0c89c2c56094816dcad1d0693cb52dbb61720797d8b2b0e2d25f9937a464de56"
+  },
+  {
+    "path": "config/smoothboot.json",
+    "hash": "0dc746fb3afca8b1f21e6fead005760d25e2c73dc006c9cb932364dd2b5d86ea"
+  },
+  {
+    "path": "config/sodiumdynamiclights-client.toml",
+    "hash": "64d2ce1b1675f17e0807180b9680ef9c97e4b92ac86962b7cbf27f0db4926eb6"
+  },
+  {
+    "path": "config/stoneworks-common.toml",
+    "hash": "6080a05cd098b77c4309c967b3ddb55e22aa3386a01d5feda680f312f6cbeaae"
+  },
+  {
+    "path": "config/storagedrawers-client.toml",
+    "hash": "4c4880cbb9c0cd43cba00ce28519867e27468afaea353312d9af1a1a68d2b2c8"
+  },
+  {
+    "path": "config/storagedrawers-common.v2.toml",
+    "hash": "e42ed583bb9541c6b7241248b238b71c25db5ba691d5e62ce40e1675932a674a"
+  },
+  {
+    "path": "config/structurify.json",
+    "hash": "ac2264d704e010f94c550fd068f19a1d212b62eb525427444bf3802163b222f8"
+  },
+  {
+    "path": "config/tacz-client.toml",
+    "hash": "b90697503af40c8323e045cf8c299c59fa6250de31583218840e06680c7d7ea3"
+  },
+  {
+    "path": "config/tacz-common.toml",
+    "hash": "2c5645c6cb879b8f1917d4473c5b6c26fc57cc814d408703c9ac774f3b523958"
+  },
+  {
+    "path": "config/taczadditions-client.toml",
+    "hash": "09cb16eef0f8c16f23bbf18a98705c55412da892c96476a7fc48a5cdf4077261"
+  },
+  {
+    "path": "config/taczaddon-client.toml",
+    "hash": "a123f64a29e5d1a7c62b76bc8444238b4c87f86d82b7650629bc474dc5ce5c2b"
+  },
+  {
+    "path": "config/terrablender.toml",
+    "hash": "59d79e8bc4a42e678196a7164e5841a9803f8684f1b52b9944ce554c9f353691"
+  },
+  {
+    "path": "config/tfmg-common.toml",
+    "hash": "d91be8bffe5618e564ff447925bd23f3299f9bf0a7c928028d235505a4b7314e"
+  },
+  {
+    "path": "config/transition.json",
+    "hash": "6c0060c7301372bbc414f86a139b383e34fb620f0621badd71bb19efc3f26767"
+  },
+  {
+    "path": "config/trender.json",
+    "hash": "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
+  },
+  {
+    "path": "config/voicechat-client.toml",
+    "hash": "24a7b91377e08d0d8bc2805793c8150d473241aa816cbaa6fca9d254aa537ca5"
+  },
+  {
+    "path": "config/xaerohud.txt",
+    "hash": "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+  },
+  {
+    "path": "config/xaeropatreon.txt",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/yacl.json5",
+    "hash": "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
+  },
+  {
+    "path": "config/biomesoplenty/biome_toggles.json",
+    "hash": "6184168c00c4f45e874e0043304992c67beb5d5306e6150dec4f79dd4dd24b71"
+  },
+  {
+    "path": "config/biomesoplenty/generation.toml",
+    "hash": "9de600b6c85029f74a7549a6f7074065ac55310666c54bebd4c3bf573b0379d7"
+  },
+  {
+    "path": "config/CoroUtil/General.toml",
+    "hash": "d86beab1176c367beeed3b8fb8a2a8dfbd8a1db7293f067c01bc38c73020e398"
+  },
+  {
+    "path": "config/drippyloadingscreen/options.txt",
+    "hash": "8d0edcad69219e217683bde3437b11318db348c7cce676c7c67de99b58f0ccd5"
+  },
+  {
+    "path": "config/easy_npc/npc_base.cfg",
+    "hash": "fb7f8c9907c74519a5d4b518149e94d172e0a45521b5fcd562a23a6746bd4412"
+  },
+  {
+    "path": "config/easy_npc/render_entity_type_support.cfg",
+    "hash": "c589d2e5053f1a8bfc063e7ebde4b3f538b9ac98c79dec79ad3bc8c15ede4672"
+  },
+  {
+    "path": "config/easy_npc/spawner_type.cfg",
+    "hash": "626dabd1f2dcd11f6a4f773af53a0ac8c382e07271a169098eee4daefa5e0af8"
+  },
+  {
+    "path": "config/easy_npc/user_defined_npcs.json",
+    "hash": "03ebf1e09c95de7cae601b38688ba89a153812ff1a6cf08bdad27913e977c016"
+  },
+  {
+    "path": "config/easy_npc/skin/allay/allay_template.png",
+    "hash": "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a"
+  },
+  {
+    "path": "config/easy_npc/skin/cat/cat_template.png",
+    "hash": "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364"
+  },
+  {
+    "path": "config/easy_npc/skin/chicken/chicken_template.png",
+    "hash": "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422"
+  },
+  {
+    "path": "config/easy_npc/skin/creeper/creeper_template.png",
+    "hash": "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385"
+  },
+  {
+    "path": "config/easy_npc/skin/ender_man/ender_man_template.png",
+    "hash": "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3"
+  },
+  {
+    "path": "config/easy_npc/skin/fairy/fairy_template.png",
+    "hash": "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb"
+  },
+  {
+    "path": "config/easy_npc/skin/fox/fox_template.png",
+    "hash": "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6"
+  },
+  {
+    "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
+    "hash": "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c"
+  },
+  {
+    "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
+    "hash": "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd"
+  },
+  {
+    "path": "config/easy_npc/skin/husk/husk_template.png",
+    "hash": "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+  },
+  {
+    "path": "config/easy_npc/skin/illager/illager_template.png",
+    "hash": "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c"
+  },
+  {
+    "path": "config/easy_npc/skin/iron_golem/iron_golem_template.png",
+    "hash": "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6"
+  },
+  {
+    "path": "config/easy_npc/skin/orc/orc_template.png",
+    "hash": "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817"
+  },
+  {
+    "path": "config/easy_npc/skin/pig/pig_template.png",
+    "hash": "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a"
+  },
+  {
+    "path": "config/easy_npc/skin/piglin/piglin_template.png",
+    "hash": "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5"
+  },
+  {
+    "path": "config/easy_npc/skin/skeleton/skeleton_template.png",
+    "hash": "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6"
+  },
+  {
+    "path": "config/easy_npc/skin/spider/spider_template.png",
+    "hash": "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e"
+  },
+  {
+    "path": "config/easy_npc/skin/stray/stray_template.png",
+    "hash": "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+  },
+  {
+    "path": "config/easy_npc/skin/vex/vex_template.png",
+    "hash": "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf"
+  },
+  {
+    "path": "config/easy_npc/skin/villager/villager_template.png",
+    "hash": "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c"
+  },
+  {
+    "path": "config/easy_npc/skin/villager/villager_without_hat_template.png",
+    "hash": "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5"
+  },
+  {
+    "path": "config/easy_npc/skin/witch/witch_template.png",
+    "hash": "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722"
+  },
+  {
+    "path": "config/easy_npc/skin/wolf/wolf_template.png",
+    "hash": "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a"
+  },
+  {
+    "path": "config/easy_npc/skin/zombie/zombie_template.png",
+    "hash": "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54"
+  },
+  {
+    "path": "config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
+    "hash": "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516"
+  },
+  {
+    "path": "config/fancymenu/customizablemenus.txt",
+    "hash": "a474ea7af5a5f1e5b18ebf6838cf75db9fbad4227460e4572f2bfd9838d276d9"
+  },
+  {
+    "path": "config/fancymenu/custom_gui_screens.txt",
+    "hash": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+  },
+  {
+    "path": "config/fancymenu/legacy_checklist.txt",
+    "hash": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+  },
+  {
+    "path": "config/fancymenu/options.txt",
+    "hash": "f6ffc03e06b2554b3250ca8653f65fb56b3be34a6515cce80932dd97f8393c10"
+  },
+  {
+    "path": "config/fancymenu/user_variables.db",
+    "hash": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+  },
+  {
+    "path": "config/fancymenu/assets/overlay_image.png",
+    "hash": "6b7498d8a5c2dc6689e7afe5c3dd299204086a795249b94c0d972f8fc8b13685"
+  },
+  {
+    "path": "config/fancymenu/customization/title_screen_layout.txt",
+    "hash": "279c991faa71029b3b2fc39ffb73ee2cc2bb5e7576d8f6506a4c05af80bed653"
+  },
+  {
+    "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+    "hash": "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
+  },
+  {
+    "path": "config/fancymenu/ui_themes/dark.json",
+    "hash": "3f1263eaf693fdb6a315099b06797ac18830faa66c620916a80337a5082fd850"
+  },
+  {
+    "path": "config/fancymenu/ui_themes/light.json",
+    "hash": "3fcfc5f9957fbb86aea846c9ad49a24f47ca709c523c4018b584668e38b72f41"
+  },
+  {
+    "path": "config/fancytoasts/general.json",
+    "hash": "e872c082963757c55b336dd84a94196619c0ce297f6bb93966e20cc54e173c3b"
+  },
+  {
+    "path": "config/fancytoasts/toast.json",
+    "hash": "1bd81d301399012ee5e699cccbe934ae1f53a26d6bc4873ce2a3df3639ec034d"
+  },
+  {
+    "path": "config/fancytoasts/toast_filtering.json",
+    "hash": "1a88586b9259f0aa429848c03b10ebabdd9b6261ca5ff322cb7bb68b9d442116"
+  },
+  {
+    "path": "config/fpsreducer/fpsreducer-client.toml",
+    "hash": "f7637fe490fad786a7c62914711f068bc3d6909eff244f22788eb6f13d14fd0c"
+  },
+  {
+    "path": "config/incontrol/areas.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/breakevents.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/effects.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/events.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/experience.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/leftclicks.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/loot.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/phases.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/placeevents.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/rightclicks.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/spawn.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/spawner.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/incontrol/summonaid.json",
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "config/jade/hide-blocks.json",
+    "hash": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+  },
+  {
+    "path": "config/jade/hide-entities.json",
+    "hash": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+  },
+  {
+    "path": "config/jade/jade.json",
+    "hash": "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4"
+  },
+  {
+    "path": "config/jade/plugins.json",
+    "hash": "8f12e1f0480490a6343f224bc7fc2ca948955ef31bde83d9b9dcfedb217b11e3"
+  },
+  {
+    "path": "config/jade/sort-order.json",
+    "hash": "8e0eeaf02d5bce44a316c94227f480784414f1abd362f160ef3a0d9bcac31c41"
+  },
+  {
+    "path": "config/jei/blacklist.cfg",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/jei/ingredient-list-mod-sort-order.ini",
+    "hash": "1793cb4a19a1beefb30ac490fa7fd5cf163d49a93537ec0e5c762fb7cbf2f3c2"
+  },
+  {
+    "path": "config/jei/ingredient-list-type-sort-order.ini",
+    "hash": "fef84faf631abd946c6820d1f1ee82fe9d9112de7a984eea08fc3f986e262cf7"
+  },
+  {
+    "path": "config/jei/jei-client.ini",
+    "hash": "30503916553a0a302f433abd1c99a54303312cf426b7a6b49d0dff0461c82aba"
+  },
+  {
+    "path": "config/jei/jei-colors.ini",
+    "hash": "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e"
+  },
+  {
+    "path": "config/jei/jei-debug.ini",
+    "hash": "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b"
+  },
+  {
+    "path": "config/jei/jei-mod-id-format.ini",
+    "hash": "326b4f9b813ca8183bfaeee184cf7248c7a75c4d85b59322e349c0e964c253f3"
+  },
+  {
+    "path": "config/jei/recipe-category-sort-order.ini",
+    "hash": "1139f10f8e5a318100271d2c0218431b22953f26327099a871a92c5dcbacc3a6"
+  },
+  {
+    "path": "config/jei/world/local/___________2/lookupHistory.ini",
+    "hash": "c2586760e6eda64b487d91dcfabc52e2626d919946103c36db3391804ee48eb8"
+  },
+  {
+    "path": "config/jei/world/server/NightFall_53cab26d/lookupHistory.ini",
+    "hash": "b99fc6457dfa2fa59b6d5531bd8c8b68d80afbd5c30356d91abac8187b8995bd"
+  },
+  {
+    "path": "config/konkrete/locals/de_de.local",
+    "hash": "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
+  },
+  {
+    "path": "config/konkrete/locals/en_us.local",
+    "hash": "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a"
+  },
+  {
+    "path": "config/konkrete/locals/pl_pl.local",
+    "hash": "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8"
+  },
+  {
+    "path": "config/konkrete/locals/pt_br.local",
+    "hash": "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
+  },
+  {
+    "path": "config/presencefootsteps/userconfig.json",
+    "hash": "6cffea1c20852a079342429a0f223fcc45993a51596c4736e0fe1910c3fcba52"
+  },
+  {
+    "path": "config/skinrestorer/config.json",
+    "hash": "d8464f99f08a42ca57b05c4e6b7ce1a1cae415fefbd1628a4f29fd8edade83f1"
+  },
+  {
+    "path": "config/skinrestorer/mojang_profile_cache.json",
+    "hash": "823a750df0ecb5b259b5e963ee9c770beead67637d413c261c10256c8ca80d96"
+  },
+  {
+    "path": "config/sound_physics_remastered/occlusion.properties",
+    "hash": "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+  },
+  {
+    "path": "config/sound_physics_remastered/reflectivity.properties",
+    "hash": "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+  },
+  {
+    "path": "config/sound_physics_remastered/soundphysics.properties",
+    "hash": "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+  },
+  {
+    "path": "config/sound_physics_remastered/sound_rates.properties",
+    "hash": "5f1504449fc28518262db4f6df2c4af5799bc8ea7e4a964ce80c5d70239b0ca9"
+  },
+  {
+    "path": "config/voicechat/category-volumes.properties",
+    "hash": "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+  },
+  {
+    "path": "config/voicechat/player-volumes.properties",
+    "hash": "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+  },
+  {
+    "path": "config/voicechat/translations.properties",
+    "hash": "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
+  },
+  {
+    "path": "config/voicechat/username-cache.json",
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+    "path": "config/voicechat/voicechat-client.properties",
+    "hash": "e14b7d0434afe3f61fcf6b7fbf2a6e8f5f6fb0ec32328b29aade3b030a3f0912"
+  },
+  {
+    "path": "config/voicechat/voicechat-server.properties",
+    "hash": "13ebdf428c7ab1c182f2d2db9d175f19c7dded1290f4467f67d8a6b001048e48"
+  },
+  {
+    "path": "config/xaero/lib/client.cfg",
+    "hash": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+  },
+  {
+    "path": "config/xaero/lib/common.cfg",
+    "hash": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+  },
+  {
+    "path": "config/xaero/lib/profiles/default.cfg",
+    "hash": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+  },
+  {
+    "path": "config/xaero/lib/server_profiles/default.cfg",
+    "hash": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+  },
+  {
+    "path": "config/xaero/minimap/client.cfg",
+    "hash": "e8990cb245f6f13cafebfa3e538cb09a706cc35be7b3e92a39334fa295c877f9"
+  },
+  {
+    "path": "config/xaero/minimap/common.cfg",
+    "hash": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+  },
+  {
+    "path": "config/xaero/minimap/default_radar_categories_client.json",
+    "hash": "3c888b22cba252e8f0a974f8c1604bc05109affbf4354ad3b16e71778c4b9774"
+  },
+  {
+    "path": "config/xaero/minimap/default_radar_categories_server.json",
+    "hash": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+  },
+  {
+    "path": "config/xaero/minimap/profiles/default.cfg",
+    "hash": "db49c4dde15db318eb25e8a43fa06992778f0e17b3a963fff5cbee35da11fb81"
+  },
+  {
+    "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+    "hash": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+  },
+  {
+    "path": "config/xaero/minimap/server_profiles/default.cfg",
+    "hash": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+  },
+  {
+    "path": "config/xaero/world-map/client.cfg",
+    "hash": "af3966ed60998f138bb9f1621ba71572dc139eaac7512c4ae2917fbeccbe2981"
+  },
+  {
+    "path": "config/xaero/world-map/common.cfg",
+    "hash": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+  },
+  {
+    "path": "config/xaero/world-map/profiles/default.cfg",
+    "hash": "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
+  },
+  {
+    "path": "config/xaero/world-map/server_profiles/default.cfg",
+    "hash": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+  },
+  {
+    "path": "config/zombieawareness/ClientConfig.toml",
+    "hash": "159ca0c651a10c34dc82f6b8ab4f9f07785a8ec3ca7a3a9330f21fcce439fc91"
+  },
+  {
+    "path": "config/zombieawareness/Features.toml",
+    "hash": "bb19833dba8f593ebf657a01a63420e733080bb496ff3569f360717e339bec52"
+  },
+  {
+    "path": "config/zombieawareness/General.toml",
+    "hash": "fd0a186c421aa5856cbd61e0d5affb719a1ffff0163fae5f45663cdde906bc07"
+  },
+  {
+    "path": "config/zombieawareness/MobLists.toml",
+    "hash": "71c538e2d892605e06ac821accf001410c039323f6085c964b70f7368069a6fc"
+  },
+  {
+    "path": "config/zombieawareness/PlayerRulesAndLists.toml",
+    "hash": "e766740f523b7da0d0cdc9db47f6e69c16489509c6b5e1eee63742c295f5f508"
+  },
+  {
+    "path": "fancymenu_data/last_world.fmdata",
+    "hash": "b34fc304c367af62b2999508854aa6f94debf269f06dbe4d10231152fce70281"
+  },
+  {
+    "path": "fancymenu_data/buddy/buddy_leveling.json",
+    "hash": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
+  },
+  {
+    "path": "fancymenu_data/buddy/buddy_save.json",
+    "hash": "f9aa939dda36163389b1f2ea1ee1edad662b66917cf67111f328120ffe3ce4a3"
+  },
+  {
+    "path": "mods/Abandoned Watchtowers 6.0 Forge 1.20.1.jar",
+    "hash": "5486e54cd2eae8f8ee238f4fb893fd73c0395df213b992cf2e1012cea7e9321e"
+  },
+  {
+    "path": "mods/additional_lights-1.20.1-2.1.7.jar",
+    "hash": "9f11e3341e4bb6a90b3fae2b947bac4513ab9df913e5dfb53fe223f3e1f621a1"
+  },
+  {
+    "path": "mods/alcocraftplus-1.20-2.1.0-forge.jar",
+    "hash": "b0005e37573521113e807cfa098ba023ceecf75da386d3a180af4b5af11c188f"
+  },
+  {
+    "path": "mods/AmbientSounds_FORGE_v6.3.4_mc1.20.1.jar",
+    "hash": "1368504e00bc50ba268d0f73558176889000ce11cad42dbab12e33a59d645495"
+  },
+  {
+    "path": "mods/Amplified_Nether_1.21.x_v1.2.13.jar",
+    "hash": "2b95ede73b0cf177a79078c1a5f2d21f9333e2fdcabde6d26b7fedeedb151588"
+  },
+  {
+    "path": "mods/architectury-9.2.14-forge.jar",
+    "hash": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+  },
+  {
+    "path": "mods/auudio_forge_1.0.3_MC_1.19.3.jar",
+    "hash": "e4b77a49a41d8ec4015c5124b9b26ee89608dabf13829730f268c5be990dfe27"
+  },
+  {
+    "path": "mods/AxesAreWeapons-1.7.3-forge-1.20.2.jar",
+    "hash": "2b6c094a48afb9a917976ffc8d9f6de9cb13c6ba88e061c6c742afe69fdf401a"
+  },
+  {
+    "path": "mods/BadMobs-1.20.1-19.0.4.jar",
+    "hash": "b36e64f510404c0984d7d5358e6e99937516d0eeab3ec534eaa638c8b29dfd85"
+  },
+  {
+    "path": "mods/baguettelib-1.20.1-Forge-1.1.6.jar",
+    "hash": "2e61c531121902499b558aa22b9860a5a1d7aaa26f9b5ea727d8a758d808470f"
+  },
+  {
+    "path": "mods/balm-forge-1.20.1-7.3.38-all.jar",
+    "hash": "cbe8008218f0f574bc1f78b532cac5f978c33bf36ae2e14805340eab445fdb08"
+  },
+  {
+    "path": "mods/berezka_api-1.2.8.1-forge-1.20.1.jar",
+    "hash": "e6965ffa2fc75dffb750cb6ae8030cf654c3dbf96ed867b82e9694686a1965bc"
+  },
+  {
+    "path": "mods/berezka_api_for_nolando_structurez-1.0.0.jar",
+    "hash": "65b4af2914406b73a4540a72adaa8406886cd75a92909737283df8404f566334"
+  },
+  {
+    "path": "mods/BetterThirdPerson-Forge-1.20-1.9.0.jar",
+    "hash": "e8b575996cc5ff40e010161cca8923b8367ce210999da7f00487d4ce0de63755"
+  },
+  {
+    "path": "mods/BiomesOPlenty-1.20.1-18.0.0.592.jar",
+    "hash": "c587b49931e62f89c2673936a5e7269c6daabb713dbcc30813cb0f76da37e01d"
+  },
+  {
+    "path": "mods/boons essenials 2.1.1.jar",
+    "hash": "2d0e944764e9dbef2dd4e4414b6d0716cf6e7724e753b3ae2830eec87332542d"
+  },
+  {
+    "path": "mods/bulletarmorenchant-1.0-1.20.1 chineseadd.jar",
+    "hash": "aee1398f107dcf3cf15d091f02e6880401b74bc7d6c8ce7db895c5334b5be901"
+  },
+  {
+    "path": "mods/CameraOverhaul-v2.0.6-forge+mc[1.20.0-1.20.5].jar",
+    "hash": "2ad26110d6e88e8caece7085cf3d9938cdff3b8af6296a7132a07c80b90d37ac"
+  },
+  {
+    "path": "mods/canary-mc1.20.1-0.3.3.jar",
+    "hash": "51f6d78dd6c7874657e5757fd2f5d780aa3cd415052ad071077b8894c6430942"
+  },
+  {
+    "path": "mods/chisel-1.20.1-Forge-1.3.1.jar",
+    "hash": "3fef6eb58f700771475e5e7bc5c94a8a677a4adc809a5ae6087af2caf70be4ed"
+  },
+  {
+    "path": "mods/clockscreen-1.0.0.jar",
+    "hash": "7515974aa9ede40beb45814389d58959e5576ce63b068a3e9cd78ab679d5c450"
+  },
+  {
+    "path": "mods/cloth-config-11.1.136-forge.jar",
+    "hash": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+  },
+  {
+    "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+    "hash": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
+  },
+  {
+    "path": "mods/collective-1.20.1-8.13.jar",
+    "hash": "80dd754b75c530768904e912ace11e0cf4deac7d1784b883dbeaead082469cd2"
+  },
+  {
+    "path": "mods/comforts-forge-6.4.0+1.20.1.jar",
+    "hash": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c"
+  },
+  {
+    "path": "mods/coroutil-forge-1.20.1-1.3.6.jar",
+    "hash": "33c1b550bbfb187c189188d88cd82dc54d6cc36fffedbfef89af469d846dd2f9"
+  },
+  {
+    "path": "mods/create-1.20.1-6.0.8.jar",
+    "hash": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+  },
+  {
+    "path": "mods/create-new-age-1.1.7f+forge-mc1.20.1.jar",
+    "hash": "8b8b14159ef1a696bc86f60ae474ed73ef0daba906e2a5aa9cea94d44ebafd38"
+  },
+  {
+    "path": "mods/create_connected-1.1.13-mc1.20.1-all.jar",
+    "hash": "d3a2625f2fb07223db7782f4e55ca1293bd2427b4d2fe4b5cdb031bdf055eed7"
+  },
+  {
+    "path": "mods/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+    "hash": "3d2271f7d9d2e32fca46d19f3b6ab4372d30e0ea3eb26c809c23366e8d503e16"
+  },
+  {
+    "path": "mods/CTM-1.20.1-1.1.10.jar",
+    "hash": "3d7ec24d1cf7f9ea4ef0714a4ebee30d7bb1268e46510d22055033cf6454f7bc"
+  },
+  {
+    "path": "mods/cupboard-1.20.1-2.7.jar",
+    "hash": "63a1b6e8e9cffd53f283fae04f64b8d63dcaaa99fe0e383bb664f23ec87d395f"
+  },
+  {
+    "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+    "hash": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+  },
+  {
+    "path": "mods/customcameraview-forge-1.20.1-1.0.1.jar",
+    "hash": "a042b760dcc13f8a682495adde58693f79f7530a6800879f34be69f58f396a90"
+  },
+  {
+    "path": "mods/CustomStartingGear-1.20-2.0.3.jar",
+    "hash": "7c50129c62cd5f6298a5ba4e5ff15cc147f809bde961c7ef646fc5efd6588ec7"
+  },
+  {
+    "path": "mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+    "hash": "03ae31ac7f33a8c396560bf00188ec3fe78febf77d6930dd814cf18a14a29477"
+  },
+  {
+    "path": "mods/doubledoors-1.20.1-7.2.jar",
+    "hash": "1847baf0f97a3ebc07735743b0e226c45dd7c289cd03214bcfc7f49ed44ccb1e"
+  },
+  {
+    "path": "mods/drippyloadingscreen_forge_3.1.0_MC_1.20.1.jar",
+    "hash": "5dc8087df6d6d8849fe1df5a6a342268a6986731ee801cb46a58d725d9e1e204"
+  },
+  {
+    "path": "mods/DustrialDecor-1.3.5-1.20.jar",
+    "hash": "f5bc2e0d9d47de0ed4ae1053e49d7a1e02723896f885c8d317a2817784394792"
+  },
+  {
+    "path": "mods/easy_npc-forge-1.20.1-6.12.0.jar",
+    "hash": "3b1240b587f86a9a985d486c5f1f86432cd9706ae1a72c1ce6beaf8bfb200f40"
+  },
+  {
+    "path": "mods/easy_npc_bundle-forge-1.20.1-6.12.0.jar",
+    "hash": "410688034a803ccf5475fa7c11096454cad3eb5cfe57e58e58c2c96f90b63e3c"
+  },
+  {
+    "path": "mods/easy_npc_config_ui-forge-1.20.1-6.12.0.jar",
+    "hash": "d42ccc5e3a466dd2c3d30a6f7b5b631d9d65c73d773c136de516a40992c393ad"
+  },
+  {
+    "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+    "hash": "366bf4208a96bd6e3118d326a1f8a37b418e932de527340fb348b835fccce5ce"
+  },
+  {
+    "path": "mods/EquipmentCompare-1.20.1-forge-1.3.7.jar",
+    "hash": "21805771b6fe1a05abf7c6c87689a60e97b167179ba31a5c4c2b47fb0a3b7632"
+  },
+  {
+    "path": "mods/extragore-1.20.1-5.2.3.1.jar",
+    "hash": "c3d2547819d06deb51906e1abf7bf44e229f1d6e1dad274fa1c9ea1fe3950632"
+  },
+  {
+    "path": "mods/fallingleaves-1.20.1-2.1.2.jar",
+    "hash": "6202d8241f01e21278fd5de644fd2e992824069f2cf0fc9dc6a74ab2218015b6"
+  },
+  {
+    "path": "mods/fancymenu_forge_3.8.1_MC_1.20.1.jar",
+    "hash": "ba1ddf0f61def8ea87e7757ebb45f1390e1da0f7ebce1aff299b0a169b045858"
+  },
+  {
+    "path": "mods/fancytoasts-forge-1.20.1-1.4.6.jar",
+    "hash": "ab1b5b9a3b19580bb7bb36f8097d08f6505317de4496f4c20fb93604173b71ab"
+  },
+  {
+    "path": "mods/ferritecore-6.0.1-forge.jar",
+    "hash": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+  },
+  {
+    "path": "mods/FpsReducer2-forge-1.20.1-2.5.1.jar",
+    "hash": "997f034210e0fca20fa5a0e6ddd370c5444854fc97e69910161104160cea41ce"
+  },
+  {
+    "path": "mods/framework-forge-1.20.1-0.8.0.jar",
+    "hash": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+  },
+  {
+    "path": "mods/Fusion-1.20.1-6.0.0.3.jar",
+    "hash": "02953d82659362bfb9d4c82af96014e04901982a8119ba962efab2eb2d996606"
+  },
+  {
+    "path": "mods/geckolib-forge-1.20.1-4.8.3.jar",
+    "hash": "8b90e11871a58b63816e99c529e6c932bc88e6beb3fec97ad618e22217df3250"
+  },
+  {
+    "path": "mods/giacomos_bookshelf-1.20.1-1.3.9.jar",
+    "hash": "ee6bdb31d7936dc85adea7d465d123aa7a8841d63b04468c3050fac713981859"
+  },
+  {
+    "path": "mods/gravestone-forge-1.20.1-1.0.35.jar",
+    "hash": "3d31bd224bc1f9055c502cf675416ae8046dbc15bf2db6627e26a032da437e85"
+  },
+  {
+    "path": "mods/guccivuitton-1.20.1-0.2.2.jar",
+    "hash": "9247e55f20acf8ec89af56d4ad45fcc8fe08bee9f7189421ef31835f3516bd57"
+  },
+  {
+    "path": "mods/hourglass-1.20-1.2.1.1.jar",
+    "hash": "7d48369749b33717ce79749a71ce63a08b62f266f22e4819e37d9f2a679dca86"
+  },
+  {
+    "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
+    "hash": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+  },
+  {
+    "path": "mods/imitari-0.1.0.jar",
+    "hash": "8d72df4fdcde9fc22df300feb3e295d9a5b462547f9fca652583d0999bf1bc0b"
+  },
+  {
+    "path": "mods/ImmediatelyFast-Forge-1.5.4+1.20.4.jar",
+    "hash": "da781a31b2c8d8a845ed48c89b6463f1df3f2c655de10d8d4f5bed8123ff68a8"
+  },
+  {
+    "path": "mods/Immersive Vehicles-1.20.1-24.0.0.jar",
+    "hash": "274c68a6b6cf9bd5fd97af8358ce2d58fed2a49685f20079d744e8b74800277b"
+  },
+  {
+    "path": "mods/immersive_melodies-0.6.0+1.20.1-forge.jar",
+    "hash": "7625e0cf725b4316a61a30bc2fd3a50c80f29001502e3fd90852e573263d937a"
+  },
+  {
+    "path": "mods/incontrol-1.20-9.4.6.jar",
+    "hash": "85d64d0f81f6eb6e1e2fa2a97a0aeabcea9e371498c3853b12c3697891e57f2c"
+  },
+  {
+    "path": "mods/invtweaks-1.20.1-1.2.2.jar",
+    "hash": "54ba6fd7d5e4b9a9dadf6876153b99a94b4997f8d4ee0e46c9c58ea5c8c95802"
+  },
+  {
+    "path": "mods/itemdrop-1.0.0.jar",
+    "hash": "fab5d4dc28059dab058831a75d070036566ebde68b17561126254878c02a0878"
+  },
+  {
+    "path": "mods/Jade-1.20.1-Forge-11.13.2.jar",
+    "hash": "31949971a7a8d5a5bc95ad9d400cbedfd2d65ffbfb3cea7c0b2fa3b47431a0a5"
+  },
+  {
+    "path": "mods/jei-1.20.1-forge-15.20.0.129.jar",
+    "hash": "5e5af05aa082f5844c7b3ed0b3bd9374e160ae1914906f71d90c5656e4e80039"
+  },
+  {
+    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+    "hash": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
+  },
+  {
+    "path": "mods/kotlinforforge-4.12.0-all.jar",
+    "hash": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+  },
+  {
+    "path": "mods/libIPN-forge-1.20-4.0.2.jar",
+    "hash": "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
+  },
+  {
+    "path": "mods/lithosphere 1.6 17.06.2025 (1.20 - 1.20.4).jar",
+    "hash": "cc3941873f1037b356e2dca436332f39b03e22670ba17d4abf98e4abae5a5185"
+  },
+  {
+    "path": "mods/lithostitched-forge-1.20.1-1.4.11.jar",
+    "hash": "c19a5a36c0e6cb3782cf7ca5b9648fb1bce5fc41fd737bed423a1f4971bccf75"
+  },
+  {
+    "path": "mods/lootr-forge-1.20-0.7.35.94.jar",
+    "hash": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
+  },
+  {
+    "path": "mods/lradd-1.20.1-0.3.0.jar",
+    "hash": "4cf60b30e843ecd92b5ff05bcfa12a89754e7ad947b6d3ea8485eb340d5f1783"
+  },
+  {
+    "path": "mods/lrarmor-1.20.1-0.1.4.4.jar",
+    "hash": "5955aac740c88a5a378b42bcd001953ccdcb228878a77813637856e276e3210d"
+  },
+  {
+    "path": "mods/LuckPerms-Forge-5.4.102.jar",
+    "hash": "935beff65a4d248880e004ccb5fc2f1cc5d63d3f24870ff8d472cbefa31016da"
+  },
+  {
+    "path": "mods/mcw-doors-1.1.2-mc1.20.1forge.jar",
+    "hash": "ca3f93a513f692b28456d1df0bb562ff27564539307618602462ef0d262384a0"
+  },
+  {
+    "path": "mods/mcw-lights-1.1.5-mc1.20.1forge.jar",
+    "hash": "174437555ff8b3938b5af8fa3f6efcc528fc101e90e35b89570323e4a3726f0a"
+  },
+  {
+    "path": "mods/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+    "hash": "7674d829d5a38d91ca68061e087fded92e976e3e461edcf75117e37a257e8f10"
+  },
+  {
+    "path": "mods/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+    "hash": "3554317ad8d082a3d9fb5d8b387f5206e545323b4387ed1b93b7b3bf889def3f"
+  },
+  {
+    "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+    "hash": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
+  },
+  {
+    "path": "mods/MineTraps-1.20.2-(v.2.3.0a).jar",
+    "hash": "b4ceaed96004b98d4777ec4488af0249840bca5f86d026ff81225bf0f05630a6"
+  },
+  {
+    "path": "mods/modernfix-forge-5.26.2+mc1.20.1.jar",
+    "hash": "e9f00f787a78a976b8493eafeee63ff08fadb31bcb0a1e938d7b940d17ac70ae"
+  },
+  {
+    "path": "mods/monolib-forge-1.20.1-2.1.0.jar",
+    "hash": "56dad99fa50735b2ab6875717c6234e1fec05cc45d004ba44e3065b1130616de"
+  },
+  {
+    "path": "mods/MyServerIsCompatible-1.20-1.0.jar",
+    "hash": "74bd64fe43eefa4a81006184b7558ceff20f6579597c0c35baeb44e70cfaaf51"
+  },
+  {
+    "path": "mods/Necronomicon-Forge-1.6.0+1.20.1.jar",
+    "hash": "403b23457288c624a55feb90d5e813c88c23a611bc42cda397c4bfac94b4c3a3"
+  },
+  {
+    "path": "mods/neonlamps-1.0.0.jar",
+    "hash": "db431154535cf4c7a0f83952faad308ace9982eebc21e1a21013d81ef9243c42"
+  },
+  {
+    "path": "mods/nightfall-1.0.0.jar",
+    "hash": "ff38b30dcebd6921364d6dac8df9157162a3b1e8a84874ceb248d5402d292414"
+  },
+  {
+    "path": "mods/nobz-1.3.jar",
+    "hash": "d25dffd2517685560358adcfd43256426ef8426cbb4f1b56049d1db76ecccbfc"
+  },
+  {
+    "path": "mods/nolandoapocalypse-1.0.0-1.20.1.jar",
+    "hash": "41c829c658bd112bbdf875fa6e081526ec87f2608183afa404a7b61ded6abadf"
+  },
+  {
+    "path": "mods/nolandostructurez-0.0.1-1.20.1.jar",
+    "hash": "a64b3fd0c8c8b88da50836fb00bbe5d091ce18cf8fcbc4b524ba438e602ed3fc"
+  },
+  {
+    "path": "mods/nozombievillagers-1.20-46.1.0.jar",
+    "hash": "cfc5063607419e7d1be03b50a1432a3fe78532c6016b285a982a2aff2e5650b9"
+  },
+  {
+    "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+    "hash": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+  },
+  {
+    "path": "mods/opacbonusclaims-1.2.0-1.20.1.jar",
+    "hash": "21990b76c6723919f9a871f13bf510d828cafa3028ea4e6bdb7b681d86150f20"
+  },
+  {
+    "path": "mods/opacpvp-forge-1.0.1-1.20.1.jar",
+    "hash": "fc266bc54b6f38db3228f829a1a4426160302c2a09f0f5993f67eba714033db2"
+  },
+  {
+    "path": "mods/open-parties-and-claims-forge-1.20.1-0.25.8.jar",
+    "hash": "537a28a1a6cb62bf7e76c0ac2267dfd8644937ce3075b1d16a56d3968051413f"
+  },
+  {
+    "path": "mods/packetfixer-3.3.1-1.18-1.20.4-merged.jar",
+    "hash": "4f641e4e204315a55b3f5a33e3039076ba08c95b68ac9280ea0081fb27470c13"
+  },
+  {
+    "path": "mods/ParCool-1.20.1-3.4.3.2.jar",
+    "hash": "5391679a6302224b4d3bcbf78acd8b0ebbda47f27366c2531bbfb30f40052024"
+  },
+  {
+    "path": "mods/petrolpark-1.20.1-1.4.27-all.jar",
+    "hash": "6b419f787a9a068b944f6125c0a362c4ffa73d3650ea1d03c0545c507f8cf01f"
+  },
+  {
+    "path": "mods/petrolsparts-1.20.1-1.2.3-all.jar",
+    "hash": "be37ff8112951cc24463a3fc4c55dee0231b52c7b8583c571b005d1e02045f0a"
+  },
+  {
+    "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+    "hash": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+  },
+  {
+    "path": "mods/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+    "hash": "447dd543e178a9454ccf3bf0d9d7bd7957b1af6da9d74f2cd3d9b5fbe8548e98"
+  },
+  {
+    "path": "mods/protection_pixel-2.2.1-forge-1.20.1.jar",
+    "hash": "d94b944dce3a4cc0d88c167366bf9e95efa5e58212403df7fec463d490f36592"
+  },
+  {
+    "path": "mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+    "hash": "f3077a9f817629b8e8929c1951042d1a1adc62d30b72adebd54d2b074a4faf4f"
+  },
+  {
+    "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+    "hash": "540fb6437e8a60d53c46f383689b06d2f8156fb701763e3e8b02e4aaa9f9664a"
+  },
+  {
+    "path": "mods/saturn-mc1.20.1-0.1.3.jar",
+    "hash": "7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8"
+  },
+  {
+    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+    "hash": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
+  },
+  {
+    "path": "mods/SimpleCoreLib-1.20.1-6.0.1.2.jar",
+    "hash": "20782de059615c0acd84c65f46fe70e8de0b6861a96cd2a1b443005828eaf6d0"
+  },
+  {
+    "path": "mods/SimpleLogin-1.20.1-1.0.2-all.jar",
+    "hash": "b3312fccafe5bb51874dc048b9d24ba2c1cddcbfe109ae8d4b5d93fe11629777"
+  },
+  {
+    "path": "mods/simpleloot-1.0.0.jar",
+    "hash": "18c35eeee381ed2e74a7ce6e7023cdf3fc9c922f3ec0ddcf7e8934f3590b52c0"
+  },
+  {
+    "path": "mods/skinrestorer-2.5.0+1.20-forge.jar",
+    "hash": "4411cc6942e139c14e84ea218030fd3426240083e01c98a8d41eef7d5fa11780"
+  },
+  {
+    "path": "mods/smallships-forge-1.20.1-2.0.0-b1.4.jar",
+    "hash": "f79a4dcab3e1c8e4d14467cbfa655f4a16e0f0d0901e8f9bde9e3f5e36735eff"
+  },
+  {
+    "path": "mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+    "hash": "5a0d2682493ffa7b140a7b81f0d1e70c7536c97969397cf9e718e31391b5b9d5"
+  },
+  {
+    "path": "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+    "hash": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4"
+  },
+  {
+    "path": "mods/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+    "hash": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415"
+  },
+  {
+    "path": "mods/softerhaybales-1.20.1-3.4.jar",
+    "hash": "aac1f715181d228de8818e8fd46a34b4b56bd9d4536d1af7d5efbdb1ff946a23"
+  },
+  {
+    "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+    "hash": "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c"
+  },
+  {
+    "path": "mods/starlight-1.1.2+forge.1cda73c.jar",
+    "hash": "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500"
+  },
+  {
+    "path": "mods/Steam_Rails-1.7.2+forge-mc1.20.1.jar",
+    "hash": "da82605f01a4a43ea0907467583704253c2e718392d44be1cd7b9761edcb0da1"
+  },
+  {
+    "path": "mods/Stoneworks-v8.0.0-1.20.1-Forge.jar",
+    "hash": "70561111344dec1a1df708722c403cdaf84cb6a7583be9f19f5bb95e53a39f72"
+  },
+  {
+    "path": "mods/StorageDrawers-forge-1.20.1-12.14.3.jar",
+    "hash": "e7af06fe1c2104ad4c0d8bd2c35388cdf1f9e12e637515c9c24915c656731d30"
+  },
+  {
+    "path": "mods/structurify-forge-2.0.17+mc1.20.1.jar",
+    "hash": "3ce2f2dfa09c1306a92f4be10aac5500c1ea32a703e788cc574d734ef37a818e"
+  },
+  {
+    "path": "mods/survival_instinct-1.0.2-forge-1.20.1.jar",
+    "hash": "ca344cbc2ba24950074fdfd822af633bd120dfda30084d9b94f3346652c524ad"
+  },
+  {
+    "path": "mods/tacz-1.20.1-1.1.7-hotfix.jar",
+    "hash": "d8cfadd19fd760573967d78e1bb25defda4c649c2655a8b033d9a70dd4caa176"
+  },
+  {
+    "path": "mods/taczadditions-1.20.1-0.8.0-BETA.jar",
+    "hash": "a369db4cfe6008112d631482e514577db2effb4cfe3cf4579023e62b2bc4d040"
+  },
+  {
+    "path": "mods/taczaddon-1.20.1-1.1.6.jar",
+    "hash": "284771da8c31723dc85cb5fa04de2504075c338b7cc9d38688a288c32fbc6e1d"
+  },
+  {
+    "path": "mods/taczammoquery-1.20.1-1.0.0.jar",
+    "hash": "a3c7c29493385d274f4e1f95996213d49136a7a7a2a648a8c404aa49b468b071"
+  },
+  {
+    "path": "mods/taczblueprints-1.20.1-0.1.2.jar",
+    "hash": "c46fa590e756572e7b6716f518b031a0e8a07edb0ed0305d87f276a758c459c9"
+  },
+  {
+    "path": "mods/tacz_gunpack_redistribution-1.0.0+mc1.20.1+tacz1.1.4-all.jar",
+    "hash": "1f38671052fbdb9695b241f4716e9cfab6de27a45e7f9d504ac146d63d17b639"
+  },
+  {
+    "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+    "hash": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+  },
+  {
+    "path": "mods/tfmg-1.0.2f.jar",
+    "hash": "a789d1519fd4033334d0e217b252c557095b8007922247bfe53ee9db4f76a63d"
+  },
+  {
+    "path": "mods/UNU Civilian Pack [MTS] 1.20.1-22.18.0-6.7.1.jar",
+    "hash": "ac6fd1dec8bf7c39fb9e5f02ce702753d7251c64065e061b3f319c5972270c97"
+  },
+  {
+    "path": "mods/UNU Parts Pack [MTS] 1.20.1-22.18.0-6.7.3.jar",
+    "hash": "7fd904e45c37ad6e3d3535e08ca2367b191a7f07e20ac8add0517c6bd9bba3f7"
+  },
+  {
+    "path": "mods/voicechat-forge-1.20.1-2.6.11.jar",
+    "hash": "bc18210b677978cb7d0fe38de7ee0ae77b67a1f328cfe2dde592a5d88178ea1f"
+  },
+  {
+    "path": "mods/weaker_day_zombie-1.1.0-forge-1.20.1.jar",
+    "hash": "45b5993d1376db55a6645ec8e913d969ca412f351e30e2bd29605e472c8b2dbf"
+  },
+  {
+    "path": "mods/xaerominimap-forge-1.20.1-25.3.9.jar",
+    "hash": "c751f246e0f68df7a2cdd10f173158b15abc64b0927ceca296a221069e509f46"
+  },
+  {
+    "path": "mods/xaeroworldmap-forge-1.20.1-1.40.10.jar",
+    "hash": "cc183729b3a38c19ed1caceabb34442db27ab84728695d179ba26175a2a1ac46"
+  },
+  {
+    "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+    "hash": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
+  },
+  {
+    "path": "mods/zmodfood 0.6.5.jar",
+    "hash": "d76484f3419853eb6f9de199bb50509822748d634731a842382665b268cc8a3f"
+  },
+  {
+    "path": "mods/Zombie Island 1.20.1 0.1.3.5.jar",
+    "hash": "511e40bd094d6ba23125f6516f8e7bf2c63b06a9cae464f7e963f557046de4fd"
+  },
+  {
+    "path": "mods/zombieawareness-1.20.1-1.13.0.jar",
+    "hash": "d1634c2657ca05dfba161cde69360e8cf3f06ebafdc5f1944c716ac1d9ae8478"
+  },
+  {
+    "path": "mods/zombie_seige_tacz-1.0.2.jar",
+    "hash": "0d54bda612b2a9ccb1d9ee82da1abfb17a8d88b233e26c0e21a3025cc2d5da8e"
+  },
+  {
+    "path": "mods/boonsmod/rules.txt",
+    "hash": "6ad68f52c03e5e130eff4adc2d1cda93b2e8f60221ba3305a75a7518d2a9f732"
+  },
+  {
+    "path": "resourcepacks/Chests.zip",
+    "hash": "267d166c8514595323c7f3c34a2c9818f0fb1604216afa1855fae0aa33d73281"
+  },
+  {
+    "path": "resourcepacks/Conquest.zip",
+    "hash": "46103286495e2c70c938d6911e4cd8ff5f1fff862bf0e1a378a44baccd5d14f0"
+  },
+  {
+    "path": "resourcepacks/Faithful.zip",
+    "hash": "9c643c66d2e06b0707ee99f16720237974fd14e563fc7a8b5e52df5c3df6e081"
+  },
+  {
+    "path": "resourcepacks/grunge gui.zip",
+    "hash": "7a60ca56063071759f4bfe95da995e654732bc6f271d514de126f333da78bbcf"
+  },
+  {
+    "path": "resourcepacks/GUI Dark.zip",
+    "hash": "a821bfe0b7d53e34f1e923ae873d9f8f491957a79993d1bb9e198ef764bba0b7"
+  },
+  {
+    "path": "resourcepacks/MandalasGUI.zip",
+    "hash": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb"
+  },
+  {
+    "path": "resourcepacks/STONEBORN.zip",
+    "hash": "c1ace45af65505dae50acf6af9585cf167484e3336f6d873354735a85a20700e"
+  },
+  {
+    "path": "resourcepacks/TZP_1.20.1_2.7.zip",
+    "hash": "aed1af48318a160f049fe8ac52d8445848de89eebc530c45dd5c0c5dc7af95bb"
+  },
+  {
+    "path": "shaderpacks/AmethystShaders_2.1.75.zip",
+    "hash": "dbd68a0c88ef5f94a4a809595911f0a6eb3b90266787234daed4e5c1da949e82"
+  },
+  {
+    "path": "shaderpacks/Blocky-v0.5.3.2.zip",
+    "hash": "2efcebc873a3163326d87a2a39b756aec9c2730e6e71e019b1bbcc71352b37c6"
+  },
+  {
+    "path": "shaderpacks/Hysteria-Shaders-Universal-v1.1.0.zip",
+    "hash": "db48b369570723797f30f15849991d26898c148fbe32ae3cf5a72fe382062b82"
+  },
+  {
+    "path": "shaderpacks/PotatoShaders_v1.0d.zip",
+    "hash": "55aa21562dbc2860fd466719908437a8bc22ad358a673fb3c119e4bcdf1616af"
+  }
+]

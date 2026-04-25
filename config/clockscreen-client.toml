@@ -1,0 +1,21 @@
+
+["General Settings"]
+	#Включить или выключить отображение часов
+	isEnabled = true
+	#Устаревший параметр (пресеты углов)
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	position = "TOP_RIGHT"
+	#Размер часов (от 0.5 до 5.0)
+	#Range: 0.5 ~ 5.0
+	scale = 1.0
+	#Мигание двоеточия каждые полсекунды
+	doBlink = true
+	#ID шрифта
+	fontType = "minecraft:default"
+	#Положение по горизонтали (0.0 - слева, 1.0 - справа)
+	#Range: 0.0 ~ 1.0
+	xPos = 0.9
+	#Положение по вертикали (0.0 - сверху, 1.0 - снизу)
+	#Range: 0.0 ~ 1.0
+	yPos = 0.05
+

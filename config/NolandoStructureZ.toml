@@ -1,0 +1,49 @@
+#Выключить все структуры?
+DisableStructures = false
+#Будет ли появляться структура.
+AbandonedBankSpawning = true
+#Отключает спавн кастомного зомби с именем для этой структуры.
+BankSpawnZombieWithCustomName = false
+#Среднее расстояние между двумя соседними попытками генерации.
+#Range: 0 ~ 4096
+AbandonedBankSpacing = 100
+#Минимальное расстояние между двумя соседними попытками.
+#Range: 0 ~ 4096
+AbandonedBankSeparation = 60
+#Биомы в которых будут появляться эта структура.
+AbandonedBankBiomes = ["plains", "sunflower_plains", "savanna", "windswept_savanna", "savanna_plateau"]
+#Будет ли появляться структура.
+AbandonedHotelSpawning = true
+#Отключает спавн кастомного зомби с именем для этой структуры.
+HotelSpawnZombieWithCustomName = false
+#Среднее расстояние между двумя соседними попытками генерации.
+#Range: 0 ~ 4096
+AbandonedHotelSpacing = 95
+#Минимальное расстояние между двумя соседними попытками.
+#Range: 0 ~ 4096
+AbandonedHotelSeparation = 55
+#Биомы в которых будут появляться эта структура.
+AbandonedHotelBiomes = ["savanna", "savanna_plateau", "windswept_savanna"]
+#Будет ли появляться структура.
+OvergrownSuburbanSpawning = true
+#Отключает спавн кастомного зомби с именем для этой структуры.
+SuburbanSpawnZombieWithCustomName = false
+#Среднее расстояние между двумя соседними попытками генерации.
+#Range: 0 ~ 4096
+OvergrownSuburbanSpacing = 80
+#Минимальное расстояние между двумя соседними попытками.
+#Range: 0 ~ 4096
+OvergrownSuburbanSeparation = 60
+#Биомы в которых будут появляться эта структура.
+OvergrownSuburbanBiomes = ["desert", "plains", "sunflower_plains", "savanna_plateau", "windswept_savanna", "savanna"]
+#Будет ли появляться структура.
+AbandonedSuburbanSpawning = true
+#Среднее расстояние между двумя соседними попытками генерации.
+#Range: 0 ~ 4096
+AbandonedSuburbanSpacing = 85
+#Минимальное расстояние между двумя соседними попытками.
+#Range: 0 ~ 4096
+AbandonedSuburbanSeparation = 65
+#Биомы в которых будут появляться эта структура.
+AbandonedSuburbanBiomes = ["plains", "savanna", "savanna_plateau", "windswept_savanna"]
+
